@@ -1,0 +1,84 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb,geometry}
+\geometry{margin=1in}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\title{An eleven-vertex tournament with incompatible optimal orderings}
+\date{}
+\begin{document}
+\begin{abstract}
+An ordering of a tournament determines an undirected graph of backward arcs.
+We exhibit a tournament of minimum possible order for which minimizing the clique number
+and minimizing the chromatic number of this graph require different orders.
+The example uses the eleven-vertex Mycielski graph of the five-cycle.
+A reproducible finite search certifies uniqueness of the clique-minimizing order.
+\end{abstract}\maketitle
+For an order $P$, write $B(P)$ for the graph in which an unordered pair is an edge if the
+tournament arc points backward in $P$. Write $w$ and $c$ for the minima of
+$\omega(B(P))$ and $\chi(B(P))$ over all orders. The latter is the dichromatic
+number: each independent color class is forward ordered, and any partition into
+transitive classes gives a proper coloring after concatenating forward orders of the
+classes. The common-minimizer question occurs in \cite[Question 5]{a} and
+\cite[Problem 7.11]{b}.
+\begin{theorem}
+There is an eleven-vertex tournament with $w=2$ and $c=3$ whose only
+clique-minimizing order has a four-chromatic backedge graph. All tournaments
+on at most ten vertices admit a common minimizing order.
+\end{theorem}
+\begin{proof}
+Construct an undirected graph $G$ with original vertices $i$, shadow vertices $5+i$
+for $0\le i<5$, and apex $10$. For each adjacent pair $i,j$ on the original five-cycle,
+include $ij$, $i(5+j)$ and $j(5+i)$. Join every shadow to the apex.
+Take
+\[
+P=(0,2,10,3,1,4,6,9,5,7,8).
+\]
+Orient each pair forward in $P$ except for the twenty edges of $G$, which point
+backward. Thus $B(P)=G$. The graph is triangle-free: the original cycle has no
+triangle, each shadow sees two nonadjacent originals, and the apex sees only
+independent shadows. It is four-chromatic. Color the cycle with three colors,
+give each shadow its original's color and use a fourth color at the apex.
+Conversely, in any three-coloring take color three at the apex. Recolor every
+original of color three with its shadow's color. The former color-three originals
+form an independent set, and their shadows see both cycle neighbors.
+This would two-color an odd cycle. The directed cycle
+$10\to4\to9\to10$ precludes a forward order of the whole tournament. Hence $w=2$.
+
+\smallskip
+\noindent\emph{Finite certificate.}
+Extend a triangle-free prefix of an order by appending an unused $v$.
+Let $S$ be the vertices of the prefix to which $v$ sends an arc.
+They are exactly its new backedge neighbors, so the extension is admissible
+if and only if the preceding backedge graph induces no edge on $S$.
+Starting with the empty prefix and trying every unused vertex therefore
+enumerates every triangle-free full order exactly once. At lengths zero through
+eleven the numbers of admissible prefixes are
+\[
+\begin{gathered}
+1,\ 11,\ 110,\ 872,\ 5146,\ 21188,\ 56870,\ 91923,\\
+80754,\ 32814,\ 4511,\ 1 .
+\end{gathered}
+\]
+The single surviving order is $P$. The accompanying Python replay constructs
+the tournament from its definition and checks this certificate; a second
+enumeration extends suffixes from the opposite end.
+
+The three lists $(1,0,2)$, $(6,9,5,7,8,10)$, and $(4,3)$ partition the tournament
+into forward classes, so $c\le3$. A two-coloring in any order would make
+its backedge graph triangle-free, forcing the order to be $P$, where four
+colors are necessary. Thus $c=3$.
+
+For minimality, every tournament on at most ten vertices has dichromatic number
+at most three \cite{n}, and every triangle-free graph on at most ten vertices
+is three-colorable \cite{ch}. Always $w\le c$. If $w=c$, a color-optimal order
+also attains $w$. If $w=1$, the tournament is transitive. The only remaining case
+is $(w,c)=(2,3)$, in which any clique-optimal order is triangle-free and
+hence three-colorable. This completes the proof.
+\end{proof}
+\smallskip\noindent\textit{Scope and evidence.}
+Only the displayed example requires a finite computation; the exclusion of all
+smaller orders uses the two cited theorems. AI assisted with construction,
+verification and presentation under human direction. Internally reviewed, not peer reviewed.
+\bibliographystyle{amsplain}\bibliography{references}
+\end{document}

@@ -1,0 +1,20 @@
+{
+  "title": "An eleven-vertex tournament with incompatible optimal orderings",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "DannyExperiments"
+    }
+  ],
+  "keywords": [
+    "tournaments",
+    "backedge graphs",
+    "dichromatic number",
+    "clique number",
+    "Grötzsch graph",
+    "vertex orderings",
+    "finite certificate"
+  ],
+  "description": "Must a tournament admit an order that minimizes both the clique number and the chromatic number of its backedge graph? This eleven-vertex counterexample answers Problem 7.11 of Aubian and Coulomb and Question 5 of Aboulker, Aubian, Charbit and Lopes. One order uniquely minimizes the clique number at two and needs four colors. Another order uses three colors, the dichromatic number of the tournament.\n\nThe construction orients most arcs forward in a specified order and reverses exactly the twenty edges of the Grötzsch graph. Its three-color obstruction comes from the original five-cycle and the five shadow vertices. A triangle-free prefix of a vertex order can be extended by a new last vertex precisely when its backward neighbors form an independent set. Enumerating all such extensions leaves one order. Three explicit transitive classes supply the second ordering.\n\nThe Grötzsch graph and the minimum-size bounds for triangle-free four-chromatic graphs and four-dichromatic tournaments are established results. The construction couples these ingredients with an order-uniqueness certificate. Chvátal’s and Neumann-Lara’s bounds exclude every smaller tournament. A bounded literature review located no previous resolution of this simultaneous-attainment question. Priority remains unconfirmed.\n\nTwo exact Python enumerations build orders from opposite ends and agree on the surviving order. The evidence includes the proof, replay code, rotating diagram and offline explorer. The six downloads are the paper, LaTeX source, bibliography, citation metadata, checksum ledger and complete evidence archive. Internally reviewed, not peer reviewed.\n\nThe project attributes the supplied proof to ChatGPT Astra 6.2 (OpenAI). OpenAI Codex checked the proof and prepared the illustrated release. GPT-6.2 Sol assisted with independent checking. DannyExperiments is the citation identity."
+}

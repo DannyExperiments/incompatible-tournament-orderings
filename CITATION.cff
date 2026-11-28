@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of this mathematical result."
+type: software
+title: "An eleven-vertex tournament with incompatible optimal orderings"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/incompatible-tournament-orderings"
+doi: "10.5281/zenodo.24624852"
+date-released: "2026-11-28"
+keywords:
+  - "tournaments"
+  - "backedge graphs"
+  - "dichromatic number"
+  - "clique number"
+  - "Grötzsch graph"
+  - "vertex orderings"
+  - "finite certificate"

@@ -1,0 +1,3 @@
+# Mathematical audit
+
+The prefix enumeration constructs the digraph independently and creates only edges from a newly appended vertex to earlier vertices. Every new triangle must contain that last vertex, so testing independence of its backward neighbors is necessary and sufficient. The sole full order and the explicit forward partition agree with the submitted suffix search. The recoloring proof establishes the color obstruction. Dichromatic number two would give a bipartite, hence triangle-free, order, contradicting uniqueness. For smaller tournaments the two classical size bounds leave only the pair (2,3), which any triangle-free optimal order attains simultaneously.
