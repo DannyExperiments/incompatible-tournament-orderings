@@ -1,6 +1,7 @@
 # Public source inventory
 
 - `.gitattributes`
+- `.github/workflows/lean.yml`
 - `.github/workflows/pdf.yml`
 - `.github/workflows/replay.yml`
 - `.github/workflows/verify.yml`
@@ -21,6 +22,11 @@
 - `audits/public_safe_reports/LITERATURE_AUDIT.md`
 - `audits/public_safe_reports/MATHEMATICAL_AUDIT.md`
 - `formalization/README.md`
+- `formalization/Tournament.lean`
+- `formalization/lake-manifest.json`
+- `formalization/lakefile.toml`
+- `formalization/lean-toolchain`
+- `formalization/verify.py`
 - `paper/BUILD.md`
 - `paper/CHANGELOG_FROM_CANONICAL.md`
 - `paper/PDF_PREFLIGHT.md`

@@ -1,0 +1,6 @@
+name = "tournament-certificate"
+version = "1.0.0"
+defaultTargets = ["Tournament"]
+
+[[lean_lib]]
+name = "Tournament"

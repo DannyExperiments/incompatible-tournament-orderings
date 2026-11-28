@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "packagesDir": ".lake/packages",
+  "packages": [],
+  "name": "\u00abtournament-certificate\u00bb",
+  "lakeDir": ".lake",
+  "fixedToolchain": false
+}
